@@ -548,7 +548,9 @@ button {
 
 @keyframes theme-corner-sweep {
   0% {
-    clip-path: circle(0px at var(--ripple-x, calc(100% - 2.75rem)) var(--ripple-y, calc(100% - 2.75rem)));
+    clip-path: circle(
+      0px at var(--ripple-x, calc(100% - 2.75rem)) var(--ripple-y, calc(100% - 2.75rem))
+    );
     opacity: 0.92;
   }
   70% {
