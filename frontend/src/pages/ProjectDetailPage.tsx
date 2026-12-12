@@ -69,7 +69,7 @@ export function ProjectDetailPage() {
                 fontFamily: 'var(--font-mono)',
                 fontSize: '1rem',
                 fontWeight: 700,
-                color: 'var(--accent-dark)',
+                color: 'var(--text-subtitle)',
                 marginBottom: '1.5rem',
               }}
             >

@@ -3,6 +3,7 @@ import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import { useMemo } from 'react';
 import { HomePage } from './pages/HomePage';
 import { ProjectDetailPage } from './pages/ProjectDetailPage';
+import { ThemeToggle } from './components/ui/ThemeToggle';
 
 function App() {
   const queryClient = useMemo(() => new QueryClient(), []);
@@ -14,6 +15,7 @@ function App() {
           <Route path="/" element={<HomePage />} />
           <Route path="/projects/:slug" element={<ProjectDetailPage />} />
         </Routes>
+        <ThemeToggle />
       </BrowserRouter>
     </QueryClientProvider>
   );

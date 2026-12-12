@@ -37,6 +37,7 @@ export function FeaturedProjects() {
                   className="project-index-tab"
                   style={{
                     backgroundColor: 'var(--accent-gold)',
+                    color: 'var(--text-on-gold)',
                     borderRight: 'var(--border-width) solid var(--border-main)',
                     borderBottom: 'var(--border-width) solid var(--border-main)',
                     padding: '1.5rem 1rem',
@@ -60,6 +61,7 @@ export function FeaturedProjects() {
                       fontWeight: 900,
                       lineHeight: 1,
                       margin: '0.5rem 0',
+                      color: 'var(--text-on-gold)',
                     }}
                   >
                     0{index + 1}
@@ -95,7 +97,7 @@ export function FeaturedProjects() {
                         fontFamily: 'var(--font-mono)',
                         fontSize: '0.88rem',
                         fontWeight: 700,
-                        color: 'var(--accent-dark)',
+                        color: 'var(--text-subtitle)',
                         marginBottom: '1rem',
                       }}
                     >

@@ -252,6 +252,7 @@ export function ContactSection() {
               <div
                 style={{
                   backgroundColor: 'var(--accent-gold)',
+                  color: 'var(--text-on-gold)',
                   border: 'var(--border-width) solid var(--border-main)',
                   padding: '2rem',
                   textAlign: 'center',
@@ -263,12 +264,17 @@ export function ContactSection() {
                     fontSize: '1.5rem',
                     fontWeight: 900,
                     marginBottom: '0.5rem',
+                    color: 'var(--text-on-gold)',
                   }}
                 >
                   MAIL TRANSMITTED ✓
                 </div>
                 <p
-                  style={{ fontSize: '0.95rem', color: 'var(--text-main)', marginBottom: '1.5rem' }}
+                  style={{
+                    fontSize: '0.95rem',
+                    color: 'var(--text-on-gold)',
+                    marginBottom: '1.5rem',
+                  }}
                 >
                   I will review and get in touch promptly.
                 </p>
@@ -348,12 +354,12 @@ export function ContactSection() {
                 {formStatus === 'error' && (
                   <div
                     style={{
-                      backgroundColor: '#fee2e2',
-                      border: '1.5px solid #dc2626',
+                      backgroundColor: 'var(--error-bg)',
+                      border: '1.5px solid var(--error-border)',
                       padding: '0.65rem 1rem',
                       fontFamily: 'var(--font-mono)',
                       fontSize: '0.8rem',
-                      color: '#b91c1c',
+                      color: 'var(--error-text)',
                       fontWeight: 600,
                     }}
                   >

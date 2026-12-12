@@ -95,6 +95,7 @@ export function HeroSection() {
             <div
               style={{
                 backgroundColor: 'var(--accent-gold)',
+                color: 'var(--text-on-gold)',
                 borderBottom: 'var(--border-width) solid var(--border-main)',
                 padding: '0.75rem 1.25rem',
                 display: 'flex',
@@ -130,6 +131,7 @@ export function HeroSection() {
                     height: '68px',
                     borderRadius: '50%',
                     backgroundColor: 'var(--accent-gold)',
+                    color: 'var(--text-on-gold)',
                     border: 'var(--border-width-thick) solid var(--border-main)',
                     display: 'grid',
                     placeItems: 'center',

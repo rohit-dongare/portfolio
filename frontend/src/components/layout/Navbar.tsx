@@ -311,11 +311,13 @@ export function Navbar() {
         }
         .nav-item-link:hover {
           background-color: var(--accent-gold);
+          color: var(--text-on-gold);
           border-color: var(--border-main);
           box-shadow: var(--shadow-sm);
         }
         .nav-item-link.active {
           background-color: var(--accent-gold);
+          color: var(--text-on-gold);
           border-color: var(--border-main);
           box-shadow: var(--shadow-sm);
           font-weight: 800;
@@ -336,12 +338,14 @@ export function Navbar() {
         }
         .mobile-nav-link:hover {
           background-color: var(--accent-gold);
+          color: var(--text-on-gold);
           border: 1.5px solid var(--border-main);
           box-shadow: var(--shadow-sm);
           transform: translate(-1px, -1px);
         }
         .mobile-nav-link.active {
           background-color: var(--accent-gold);
+          color: var(--text-on-gold);
           border: 1.5px solid var(--border-main);
           box-shadow: var(--shadow-sm);
           font-weight: 800;
