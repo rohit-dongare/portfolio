@@ -37,6 +37,7 @@ export function SkillsSection() {
                   style={{
                     backgroundColor:
                       idx % 2 === 0 ? 'var(--accent-gold)' : 'var(--bg-canvas-subtle)',
+                    color: idx % 2 === 0 ? 'var(--text-on-gold)' : 'var(--text-main)',
                     borderBottom: 'var(--border-width) solid var(--border-main)',
                     padding: '0.85rem 1.25rem',
                     display: 'flex',

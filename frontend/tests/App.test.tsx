@@ -43,6 +43,7 @@ describe('App', () => {
     expect(screen.getByRole('button', { name: /TRANSMIT MESSAGE/i })).toBeInTheDocument();
 
     expect(screen.getByText(/ALL RIGHTS RESERVED/i)).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /switch to dark mode/i })).toBeInTheDocument();
   });
 
   it('opens the resume pdf in a new tab when the resume link is clicked', () => {

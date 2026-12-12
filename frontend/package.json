@@ -19,6 +19,7 @@
   "dependencies": {
     "@portfolio/shared": "file:../packages/shared",
     "@tanstack/react-query": "^5.66.0",
+    "lucide-react": "^1.91.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "react-router-dom": "^7.1.1",

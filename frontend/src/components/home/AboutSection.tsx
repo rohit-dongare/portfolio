@@ -171,6 +171,7 @@ export function AboutSection() {
                   textTransform: 'uppercase',
                   letterSpacing: '0.08em',
                   marginBottom: '0.65rem',
+                  color: 'var(--text-on-gold)',
                 }}
               >
                 ★ VERIFIED CERTIFICATIONS
@@ -182,6 +183,7 @@ export function AboutSection() {
                     className="certification-card"
                     style={{
                       backgroundColor: 'var(--bg-card)',
+                      color: 'var(--text-main)',
                       border: '1.5px solid var(--border-main)',
                       padding: '0.6rem 0.85rem',
                       display: 'flex',
